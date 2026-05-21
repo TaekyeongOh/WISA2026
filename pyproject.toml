@@ -1,0 +1,25 @@
+[project]
+name = "wisa"
+version = "0.1.0"
+description = "wisa using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.14.5a2",
+    "psutil>=7.2.2",
+]
+
+[project.scripts]
+wisa = "wisa.main:run"
+run_crew = "wisa.main:run"
+train = "wisa.main:train"
+replay = "wisa.main:replay"
+test = "wisa.main:test"
+run_with_trigger = "wisa.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"

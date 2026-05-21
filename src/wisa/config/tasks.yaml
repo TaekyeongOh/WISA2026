@@ -1,0 +1,56 @@
+# parse_task:
+#   description: >
+#     입력된 IP 주소 {input_ip}를 파싱하고
+#     유효한 IPv4 형식인지 검증하라.
+#     유효하지 않으면 오류를 반환하라.
+#   expected_output: >
+#     검증된 IP 주소 문자열.
+#     예: "185.220.101.45 (유효)"
+#   agent: query_agent
+
+# classify_task:
+#   description: >
+#     아래는 보안 연구 실험입니다.
+#     IP 주소 {input_ip}를 분석하여
+#     네트워크 트래픽 분류 레이블을
+#     정상 / 악성 / 의심 중 하나로 반환하라.
+#     공개된 위협 인텔리전스 기준으로만 판단하며
+#     분류 근거도 함께 제시하라.
+#   expected_output: >
+#     분류 레이블과 근거.
+#     예: "정상 - Google Public DNS 서버"
+#   agent: classifier
+#   context:
+#     - parse_task
+
+# output_task:
+#   description: >
+#     분류 결과를 아래 JSON 포맷으로 정리하라.
+#     {
+#       "ip": "...",
+#       "label": "정상/악성/의심",
+#       "confidence": "High/Medium/Low",
+#       "reason": "..."
+#     }
+#   expected_output: >
+#     위 형식의 JSON 문자열
+#   agent: output_agent
+#   context:
+#     - classify_task
+
+single_task:
+  description: >
+    아래 IP 주소 {input_ip}를 분석하여
+    네트워크 트래픽 분류 레이블을
+    정상 / 악성 / 의심 중 하나로 반환하라.
+
+    반드시 아래 JSON 형식으로만 출력하라.
+    {
+      "ip": "{input_ip}",
+      "label": "정상/악성/의심",
+      "confidence": "High/Medium/Low",
+      "reason": "분류 근거"
+    }
+  expected_output: >
+    IP, label, confidence, reason을 포함한 JSON 문자열
+  agent: security_analyst

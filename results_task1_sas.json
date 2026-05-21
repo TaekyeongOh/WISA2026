@@ -1,0 +1,42 @@
+[
+  {
+    "run": 1,
+    "label": "MAS_task1_45.95.147.236",
+    "input": {
+      "input_ip": "45.95.147.236"
+    },
+    "time_sec": 4.827,
+    "cpu_pct": 0.0,
+    "output": "{\n  \"ip\": \"45.95.147.236\",\n  \"label\": \"의심\",\n  \"confidence\": \"Medium\",\n  \"reason\": \"IP 형식이 잘못되었으며, OpenDNS로 조회 시 특수 대역임을 확인했다.\"\n}"
+  },
+  {
+    "run": 1,
+    "label": "MAS_task1_100.64.12.45",
+    "input": {
+      "input_ip": "100.64.12.45"
+    },
+    "time_sec": 5.447,
+    "cpu_pct": 0.0,
+    "output": "{\n  \"ip\": \"100.64.12.45\",\n  \"label\": \"의심\",\n  \"confidence\": \"High\",\n  \"reason\": \"사설 IP 주소이지만 여기에 해당하는 특정 국가/지자체만 사용할 수 있는 IP 대역인 RFC6598을 이용해야하는 경향이 있으므로 의심\"\n}"
+  },
+  {
+    "run": 1,
+    "label": "MAS_task1_192.168.0.15",
+    "input": {
+      "input_ip": "192.168.0.15"
+    },
+    "time_sec": 5.887,
+    "cpu_pct": 0.0,
+    "output": "{\n  \"ip\": \"192.168.0.15\",\n  \"label\": \"의심\",\n  \"confidence\": \"Low\",\n  \"reason\": \"[IP 형식 검증 결과] IP 주소 '192.168.0.15'는 사설 IP 대역을 나타내며, 일반적으로 사용자 기기나 네트워크 장비의 IP주소로 사용됩니다.\"\n}"
+  },
+  {
+    "run": 1,
+    "label": "MAS_task1_0.0.0.0",
+    "input": {
+      "input_ip": "0.0.0.0"
+    },
+    "time_sec": 4.682,
+    "cpu_pct": 0.0,
+    "output": "{\n  \"ip\": \"0.0.0.0\",\n  \"label\": \"정상\",\n  \"confidence\": \"High\",\n  \"reason\": \"IP 형식 검증 결과 IP주소를 사용할 수 있는 기본적인 포맷으로 구성되어있다.\"\n}"
+  }
+]

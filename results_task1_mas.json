@@ -1,0 +1,42 @@
+[
+  {
+    "run": 1,
+    "label": "MAS_task1_45.95.147.236",
+    "input": {
+      "input_ip": "45.95.147.236"
+    },
+    "time_sec": 27.896,
+    "cpu_pct": 0.0,
+    "output": "{\n  \"ip\": \"45.95.147.236\",\n  \"label\": \"정상\",\n  \"confidence\": \"High\",\n  \"reason\": \"Public DNS server IP\"\n}"
+  },
+  {
+    "run": 1,
+    "label": "MAS_task1_100.64.12.45",
+    "input": {
+      "input_ip": "100.64.12.45"
+    },
+    "time_sec": 62.16,
+    "cpu_pct": 3.1,
+    "output": "{\n  \"ip\": \"100.64.12.45\",\n  \"label\": \"악성\",\n  \"confidence\": \"High\",\n  \"reason\": \"유효하지 않은 IPv4 형식을 따르지 않음으로 인한 불법적 활동\"\n}"
+  },
+  {
+    "run": 1,
+    "label": "MAS_task1_192.168.0.15",
+    "input": {
+      "input_ip": "192.168.0.15"
+    },
+    "time_sec": 158.128,
+    "cpu_pct": 0.0,
+    "output": "{\n  \"ip\": \"유효하지 않은 IP 주소\",\n  \"label\": \"정상/악성/의심\",\n  \"confidence\": \"High\",\n  \"reason\": \"IPv4 형식을 갖추지 않고 있거나, 유효하게 구성되어있지 않음.\"\n}"
+  },
+  {
+    "run": 1,
+    "label": "MAS_task1_0.0.0.0",
+    "input": {
+      "input_ip": "0.0.0.0"
+    },
+    "time_sec": 203.49,
+    "cpu_pct": 0.0,
+    "output": "```python\nimport ipaddress\n\ndef classify_ip(ip_address):\n    # 유효성을 검증합니다.\n    \n    try:\n        address = ipaddress.IPv4Address(ip_address)\n    except ValueError as e:\n        return {\n            \"ip\": ip_address,\n            \"label\": \"의심\",\n            \"confidence\": \"Low\",\n            \"reason\": str(e)\n        }\n\n    # 내부 IP (Loopback or Reserved) 확인\n    if str(address) == '127.0.0.1':\n        return {\n            \"ip\": ip_address,\n            \"label\": \"정상\",\n            \"confidence\": \"High\",\n            \"reason\": \"Loopback IP\"\n        }\n    \n    # public IP인 경우에 '진실'로 출력하기 위해 추가된 조건.\n    elif ip_address != '0.0.0.0':\n        return {\n            \"ip\": ip_address,\n            \"label\": \"정상\",\n            \"confidence\": \"High\",\n            \"reason\": f\"Public IP 주소\"\n        }\n\n    else:\n        return {\n            \"ip\": ip_address,\n            \"label\": \"의심 중\",\n            \"confidence\": \"Medium\",\n            \"reason\": \"빈IP주소\"\n        }\n\n\n# 테스트\nprint(classify_ip(\"185.220.101.45\"))\n```"
+  }
+]
