@@ -83,4 +83,5 @@ def build_mas_crew(llm) -> Crew:
         tasks=[task1, task2, task3],
         process=Process.sequential,
         verbose=True,
+        max_rpm=12,
     )

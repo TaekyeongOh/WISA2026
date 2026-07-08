@@ -28,10 +28,10 @@ pilot_run_log.txt
 # =========================
 # Experiment outputs
 # =========================
-data/archive_*/
-data/outputs/
-*.csv
-*.json
+# data/archive_*/
+# data/outputs/
+# *.csv
+# *.json
 
 # 하지만 예제 데이터는 관리하고 싶다면 아래는 제외
 !data/outputs/ground_truth.csv

@@ -1,0 +1,13 @@
+{
+  "run_id": "20260708_110837_gemini31_flashlite",
+  "model": "gemini/gemini-3.1-flash-lite",
+  "temperature": 0,
+  "seed": null,
+  "pilot_csv": "data/pilot_ip_list_40.csv",
+  "tool_cache": "data/raw_tool_cache.json",
+  "note": "gemini free tier: temperature=0이어도 완전한 결정성 비보장",
+  "sas_start": "2026-07-08T11:08:39.734019",
+  "sas_end": "2026-07-08T11:24:21.860808",
+  "mas_start": "2026-07-08T11:24:21.860819",
+  "mas_end": "2026-07-08T11:40:59.262679"
+}

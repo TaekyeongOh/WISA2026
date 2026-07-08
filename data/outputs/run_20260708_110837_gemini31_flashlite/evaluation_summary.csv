@@ -1,0 +1,3 @@
+system,total,parse_fail_count,parse_fail_rate,accuracy,f1,malicious_recall,malicious_precision,avg_runtime_sec,avg_total_tokens,total_prompt_tokens,total_completion_tokens,api_cost_usd,crew_error_count
+sas,40,0,0.0,0.725,0.154,0.125,0.2,23.55,72069.2,2486330,396438,0.0,0
+mas,40,0,0.0,0.75,0.286,0.25,0.333,24.93,568550.0,19259658,3482343,0.0,0

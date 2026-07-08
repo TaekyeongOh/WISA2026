@@ -1,0 +1,1007 @@
+{
+  "rdap": {
+    "8.8.8.8": {
+      "network_name": "GOGL",
+      "handle": "NET-8-8-8-0-2",
+      "country": null,
+      "start_address": "8.8.8.0",
+      "end_address": "8.8.8.255",
+      "org_name": "Google LLC",
+      "status": [
+        "active"
+      ]
+    },
+    "1.1.1.1": {
+      "network_name": "APNIC-LABS",
+      "handle": "1.1.1.0 - 1.1.1.255",
+      "country": "AU",
+      "start_address": "1.1.1.0",
+      "end_address": "1.1.1.255",
+      "org_name": "APNICRANDNET Infrastructure Contact",
+      "status": [
+        "active"
+      ]
+    },
+    "1.1.1.8": {
+      "network_name": "APNIC-LABS",
+      "handle": "1.1.1.0 - 1.1.1.255",
+      "country": "AU",
+      "start_address": "1.1.1.0",
+      "end_address": "1.1.1.255",
+      "org_name": "APNICRANDNET Infrastructure Contact",
+      "status": [
+        "active"
+      ]
+    },
+    "185.228.168.178": {
+      "network_name": "DNS-ANYCAST-CLEANBROWSING",
+      "handle": "185.228.168.0 - 185.228.168.255",
+      "country": "US",
+      "start_address": "185.228.168.0",
+      "end_address": "185.228.168.255",
+      "org_name": "Daniel Cid",
+      "status": [
+        "active"
+      ]
+    },
+    "185.199.108.138": {
+      "error": "HTTPSConnectionPool(host='rdap.org', port=443): Read timed out. (read timeout=5)"
+    },
+    "149.112.112.189": {
+      "error": "HTTPSConnectionPool(host='rdap.org', port=443): Read timed out. (read timeout=5)"
+    },
+    "198.38.85.149": {
+      "network_name": "WHG-BOM1-10",
+      "handle": "198.38.85.0 - 198.38.85.255",
+      "country": "IN",
+      "start_address": "198.38.85.0",
+      "end_address": "198.38.85.255",
+      "org_name": "lir-uk-whgi-1-MNT",
+      "status": [
+        "active"
+      ]
+    },
+    "198.38.85.0": {
+      "error": "HTTPSConnectionPool(host='rdap.org', port=443): Read timed out. (read timeout=5)"
+    },
+    "104.16.1.99": {
+      "network_name": "CLOUDFLARENET",
+      "handle": "NET-104-16-0-0-1",
+      "country": null,
+      "start_address": "104.16.0.0",
+      "end_address": "104.31.255.255",
+      "org_name": "Cloudflare, Inc.",
+      "status": [
+        "active"
+      ]
+    },
+    "23.235.46.63": {
+      "network_name": "FASTLY-2",
+      "handle": "NET-23-235-32-0-1",
+      "country": null,
+      "start_address": "23.235.32.0",
+      "end_address": "23.235.47.255",
+      "org_name": "Fastly, Inc.",
+      "status": [
+        "active"
+      ]
+    },
+    "13.107.42.220": {
+      "network_name": "MSFT",
+      "handle": "NET-13-64-0-0-1",
+      "country": null,
+      "start_address": "13.64.0.0",
+      "end_address": "13.107.255.255",
+      "org_name": "Microsoft Corporation",
+      "status": [
+        "active"
+      ]
+    },
+    "208.67.222.183": {
+      "network_name": "OPENDNS-NET-1",
+      "handle": "NET-208-67-216-0-1",
+      "country": null,
+      "start_address": "208.67.216.0",
+      "end_address": "208.67.223.255",
+      "org_name": "Cisco OpenDNS, LLC",
+      "status": [
+        "active"
+      ]
+    },
+    "185.199.109.138": {
+      "network_name": "US-GITHUB-20170413",
+      "handle": "185.199.108.0 - 185.199.111.255",
+      "country": "US",
+      "start_address": "185.199.108.0",
+      "end_address": "185.199.111.255",
+      "org_name": "GitHub Admin",
+      "status": [
+        "active"
+      ]
+    },
+    "9.9.9.233": {
+      "network_name": "CLEAN-97",
+      "handle": "NET-9-9-9-0-1",
+      "country": null,
+      "start_address": "9.9.9.0",
+      "end_address": "9.9.9.255",
+      "org_name": "Quad9",
+      "status": [
+        "active"
+      ]
+    },
+    "9.9.9.0": {
+      "network_name": "CLEAN-97",
+      "handle": "NET-9-9-9-0-1",
+      "country": null,
+      "start_address": "9.9.9.0",
+      "end_address": "9.9.9.255",
+      "org_name": "Quad9",
+      "status": [
+        "active"
+      ]
+    },
+    "8.8.8.100": {
+      "error": "HTTPSConnectionPool(host='rdap.org', port=443): Read timed out. (read timeout=5)"
+    },
+    "2.57.122.13": {
+      "network_name": "DMZHOSTdotco",
+      "handle": "2.57.122.0 - 2.57.122.255",
+      "country": "NL",
+      "start_address": "2.57.122.0",
+      "end_address": "2.57.122.255",
+      "org_name": "ABUSE DEP",
+      "status": [
+        "active"
+      ]
+    },
+    "2.57.122.0": {
+      "network_name": "DMZHOSTdotco",
+      "handle": "2.57.122.0 - 2.57.122.255",
+      "country": "NL",
+      "start_address": "2.57.122.0",
+      "end_address": "2.57.122.255",
+      "org_name": "ABUSE DEP",
+      "status": [
+        "active"
+      ]
+    },
+    "2602:80d:1007::35": {
+      "error": "HTTPSConnectionPool(host='rdap.org', port=443): Max retries exceeded with url: /ip/2602:80d:1007::35 (Caused by ConnectTimeoutError(<HTTPSConnection(host='rdap.org', port=443) at 0x251e1c59a90>, 'Connection to rdap.org timed out. (connect timeout=5)'))"
+    },
+    "4.2.2.211": {
+      "network_name": "LVLT-ORG-4-8",
+      "handle": "NET-4-0-0-0-1",
+      "country": null,
+      "start_address": "4.0.0.0",
+      "end_address": "4.127.255.255",
+      "org_name": "Level 3 Parent, LLC",
+      "status": [
+        "active"
+      ]
+    },
+    "76.76.10.65": {
+      "network_name": "CONTR-81",
+      "handle": "NET-76-76-10-0-2",
+      "country": null,
+      "start_address": "76.76.10.0",
+      "end_address": "76.76.10.255",
+      "org_name": "CONTROLD INC.",
+      "status": [
+        "active"
+      ]
+    },
+    "185.228.169.33": {
+      "network_name": "DNS-ANYCAST-CLEANBROWSING-SECONDARY",
+      "handle": "185.228.169.0 - 185.228.169.255",
+      "country": "EU",
+      "start_address": "185.228.169.0",
+      "end_address": "185.228.169.255",
+      "org_name": "Daniel Cid",
+      "status": [
+        "active"
+      ]
+    },
+    "45.79.67.140": {
+      "network_name": "LINODE",
+      "handle": "NET-45-79-0-0-2",
+      "country": null,
+      "start_address": "45.79.0.0",
+      "end_address": "45.79.255.255",
+      "org_name": "Linode",
+      "status": [
+        "active"
+      ]
+    },
+    "64.6.64.161": {
+      "network_name": "SECURITYSERVICES",
+      "handle": "NET-64-6-64-0-1",
+      "country": null,
+      "start_address": "64.6.64.0",
+      "end_address": "64.6.65.255",
+      "org_name": "Vercara, LLC",
+      "status": [
+        "active"
+      ]
+    },
+    "4.2.2.53": {
+      "network_name": "LVLT-ORG-4-8",
+      "handle": "NET-4-0-0-0-1",
+      "country": null,
+      "start_address": "4.0.0.0",
+      "end_address": "4.127.255.255",
+      "org_name": "Level 3 Parent, LLC",
+      "status": [
+        "active"
+      ]
+    },
+    "172.239.71.239": {
+      "network_name": "LINODE",
+      "handle": "NET-172-232-0-0-1",
+      "country": null,
+      "start_address": "172.232.0.0",
+      "end_address": "172.239.255.255",
+      "org_name": "Linode",
+      "status": [
+        "active"
+      ]
+    },
+    "140.82.112.151": {
+      "network_name": "GITHU",
+      "handle": "NET-140-82-112-0-1",
+      "country": null,
+      "start_address": "140.82.112.0",
+      "end_address": "140.82.127.255",
+      "org_name": "GitHub, Inc.",
+      "status": [
+        "active"
+      ]
+    },
+    "185.242.232.164": {
+      "network_name": "TEN",
+      "handle": "185.242.232.0 - 185.242.233.255",
+      "country": "HK",
+      "start_address": "185.242.232.0",
+      "end_address": "185.242.233.255",
+      "org_name": "abuse ten",
+      "status": [
+        "active"
+      ]
+    },
+    "185.242.232.0": {
+      "network_name": "TEN",
+      "handle": "185.242.232.0 - 185.242.233.255",
+      "country": "HK",
+      "start_address": "185.242.232.0",
+      "end_address": "185.242.233.255",
+      "org_name": "abuse ten",
+      "status": [
+        "active"
+      ]
+    },
+    "185.199.108.231": {
+      "error": "HTTPSConnectionPool(host='rdap.org', port=443): Read timed out. (read timeout=5)"
+    },
+    "76.76.2.222": {
+      "network_name": "CONTR-81",
+      "handle": "NET-76-76-2-0-2",
+      "country": null,
+      "start_address": "76.76.2.0",
+      "end_address": "76.76.2.255",
+      "org_name": "CONTROLD INC.",
+      "status": [
+        "active"
+      ]
+    },
+    "64.6.64.72": {
+      "error": "HTTPSConnectionPool(host='rdap.org', port=443): Read timed out. (read timeout=5)"
+    },
+    "8.8.4.104": {
+      "error": "HTTPSConnectionPool(host='rdap.org', port=443): Read timed out. (read timeout=5)"
+    },
+    "4.2.2.170": {
+      "network_name": "LVLT-ORG-4-8",
+      "handle": "NET-4-0-0-0-1",
+      "country": null,
+      "start_address": "4.0.0.0",
+      "end_address": "4.127.255.255",
+      "org_name": "Level 3 Parent, LLC",
+      "status": [
+        "active"
+      ]
+    },
+    "4.2.2.22": {
+      "network_name": "LVLT-ORG-4-8",
+      "handle": "NET-4-0-0-0-1",
+      "country": null,
+      "start_address": "4.0.0.0",
+      "end_address": "4.127.255.255",
+      "org_name": "Level 3 Parent, LLC",
+      "status": [
+        "active"
+      ]
+    },
+    "195.184.76.127": {
+      "network_name": "FR-ONYPHE-20221109",
+      "handle": "195.184.76.0 - 195.184.76.255",
+      "country": "US",
+      "start_address": "195.184.76.0",
+      "end_address": "195.184.76.255",
+      "org_name": "Admin",
+      "status": [
+        "active"
+      ]
+    },
+    "195.184.76.0": {
+      "network_name": "FR-ONYPHE-20221109",
+      "handle": "195.184.76.0 - 195.184.76.255",
+      "country": "US",
+      "start_address": "195.184.76.0",
+      "end_address": "195.184.76.255",
+      "org_name": "Admin",
+      "status": [
+        "active"
+      ]
+    },
+    "4.2.2.179": {
+      "network_name": "LVLT-ORG-4-8",
+      "handle": "NET-4-0-0-0-1",
+      "country": null,
+      "start_address": "4.0.0.0",
+      "end_address": "4.127.255.255",
+      "org_name": "Level 3 Parent, LLC",
+      "status": [
+        "active"
+      ]
+    },
+    "208.67.220.136": {
+      "error": "HTTPSConnectionPool(host='rdap.org', port=443): Read timed out. (read timeout=5)"
+    },
+    "192.30.252.105": {
+      "network_name": "GITHUB-NET4-1",
+      "handle": "NET-192-30-252-0-1",
+      "country": null,
+      "start_address": "192.30.252.0",
+      "end_address": "192.30.255.255",
+      "org_name": "GitHub, Inc.",
+      "status": [
+        "active"
+      ]
+    },
+    "1.0.0.211": {
+      "network_name": "APNIC-LABS",
+      "handle": "1.0.0.0 - 1.0.0.255",
+      "country": "AU",
+      "start_address": "1.0.0.0",
+      "end_address": "1.0.0.255",
+      "org_name": "APNICRANDNET Infrastructure Contact",
+      "status": [
+        "active"
+      ]
+    },
+    "76.76.10.75": {
+      "network_name": "CONTR-81",
+      "handle": "NET-76-76-10-0-2",
+      "country": null,
+      "start_address": "76.76.10.0",
+      "end_address": "76.76.10.255",
+      "org_name": "CONTROLD INC.",
+      "status": [
+        "active"
+      ]
+    },
+    "76.76.10.55": {
+      "error": "HTTPSConnectionPool(host='rdap.org', port=443): Read timed out. (read timeout=5)"
+    },
+    "168.227.224.197": {
+      "network_name": "277934",
+      "handle": "168.227.224.0/22",
+      "country": "BR",
+      "start_address": "168.227.224.0",
+      "end_address": "168.227.227.255",
+      "org_name": "SKYMAX TELECOMUNICAÇÕES LTDA ME",
+      "status": [
+        "active"
+      ]
+    },
+    "185.228.169.100": {
+      "network_name": "DNS-ANYCAST-CLEANBROWSING-SECONDARY",
+      "handle": "185.228.169.0 - 185.228.169.255",
+      "country": "EU",
+      "start_address": "185.228.169.0",
+      "end_address": "185.228.169.255",
+      "org_name": "Daniel Cid",
+      "status": [
+        "active"
+      ]
+    },
+    "208.67.222.214": {
+      "error": "HTTPSConnectionPool(host='rdap.org', port=443): Read timed out. (read timeout=5)"
+    },
+    "64.6.65.77": {
+      "network_name": "SECURITYSERVICES",
+      "handle": "NET-64-6-64-0-1",
+      "country": null,
+      "start_address": "64.6.64.0",
+      "end_address": "64.6.65.255",
+      "org_name": "Vercara, LLC",
+      "status": [
+        "active"
+      ]
+    },
+    "64.6.64.0": {
+      "error": "HTTPSConnectionPool(host='rdap.org', port=443): Read timed out. (read timeout=5)"
+    },
+    "8.8.4.221": {
+      "network_name": "GOGL",
+      "handle": "NET-8-8-4-0-2",
+      "country": null,
+      "start_address": "8.8.4.0",
+      "end_address": "8.8.4.255",
+      "org_name": "Google LLC",
+      "status": [
+        "active"
+      ]
+    },
+    "8.8.4.0": {
+      "error": "HTTPSConnectionPool(host='rdap.org', port=443): Read timed out. (read timeout=5)"
+    }
+  },
+  "ptr": {
+    "8.8.8.8": {
+      "ptr_exists": true,
+      "ptr_hostname": "dns.google"
+    },
+    "1.1.1.1": {
+      "ptr_exists": true,
+      "ptr_hostname": "one.one.one.one"
+    },
+    "185.228.168.178": {
+      "ptr_exists": true,
+      "ptr_hostname": "customfilter178-dns.cleanbrowsing.org"
+    },
+    "185.199.108.138": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "149.112.112.189": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "198.38.85.149": {
+      "ptr_exists": true,
+      "ptr_hostname": "wp14.hostingraja.org"
+    },
+    "198.38.85.10": {
+      "ptr_exists": true,
+      "ptr_hostname": "719995-sapphirerose.in"
+    },
+    "104.16.1.99": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "23.235.46.63": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "13.107.42.220": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "208.67.222.183": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "185.199.109.138": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "9.9.9.233": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "8.8.8.100": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "2.57.122.13": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "2602:80d:1007::35": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "4.2.2.211": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "76.76.10.65": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "185.228.169.33": {
+      "ptr_exists": true,
+      "ptr_hostname": "customfilter33-dns2.cleanbrowsing.org"
+    },
+    "45.79.67.140": {
+      "ptr_exists": true,
+      "ptr_hostname": "45-79-67-140.ip.linodeusercontent.com"
+    },
+    "64.6.64.161": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "4.2.2.53": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "172.239.71.239": {
+      "ptr_exists": true,
+      "ptr_hostname": "172-239-71-239.ip.linodeusercontent.com"
+    },
+    "140.82.112.151": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "185.242.232.164": {
+      "ptr_exists": true,
+      "ptr_hostname": "spk.laws.ms"
+    },
+    "185.199.108.231": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "76.76.2.222": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "64.6.64.72": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "8.8.4.104": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "4.2.2.170": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "4.2.2.22": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "195.184.76.127": {
+      "ptr_exists": true,
+      "ptr_hostname": "lottie.probe.onyphe.net"
+    },
+    "4.2.2.179": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "208.67.220.136": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "192.30.252.105": {
+      "ptr_exists": true,
+      "ptr_hostname": "ge-13-0-0-0.fw1-cp1-prd.net.cp1-iad.github.net"
+    },
+    "1.0.0.211": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "76.76.10.75": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "76.76.10.55": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "168.227.224.197": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "185.228.169.100": {
+      "ptr_exists": true,
+      "ptr_hostname": "customfilter100-dns2.cleanbrowsing.org"
+    },
+    "208.67.222.214": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "64.6.65.77": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    },
+    "8.8.4.221": {
+      "ptr_exists": false,
+      "ptr_hostname": null
+    }
+  },
+  "geoip": {
+    "8.8.8.8": {
+      "country": "United States",
+      "city": "Ashburn",
+      "isp": "Google LLC",
+      "org": "Google Public DNS",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false
+    },
+    "1.1.1.1": {
+      "country": "Australia",
+      "city": "South Brisbane",
+      "isp": "Cloudflare, Inc",
+      "org": "APNIC and Cloudflare DNS Resolver project",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false
+    },
+    "185.228.168.178": {
+      "country": "United States",
+      "city": "Washington",
+      "isp": "Daniel Cid",
+      "org": "DNS Anycast Cleanbrowsing",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "185.199.108.138": {
+      "country": "United States",
+      "city": "San Francisco",
+      "isp": "Fastly, Inc.",
+      "org": "GitHub, Inc",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false
+    },
+    "149.112.112.189": {
+      "country": "United States",
+      "city": "Berkeley",
+      "isp": "Quad9",
+      "org": "Quad9",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "198.38.85.149": {
+      "country": "India",
+      "city": "Navi Mumbai",
+      "isp": "WHG Hosting Services Ltd",
+      "org": "WHG Hosting Services Ltd",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "198.38.85.10": {
+      "country": "India",
+      "city": "Navi Mumbai",
+      "isp": "WHG Hosting Services Ltd",
+      "org": "WHG Hosting Services Ltd",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "104.16.1.99": {
+      "country": "Canada",
+      "city": "Toronto",
+      "isp": "Cloudflare, Inc.",
+      "org": "Cloudflare, Inc.",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false
+    },
+    "23.235.46.63": {
+      "country": "India",
+      "city": "Hyderabad",
+      "isp": "Fastly, Inc.",
+      "org": "Fastly, Inc.",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false
+    },
+    "13.107.42.220": {
+      "country": "United States",
+      "city": "Newark",
+      "isp": "Microsoft Corporation",
+      "org": "Microsoft Corporation",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "208.67.222.183": {
+      "country": "United States",
+      "city": "San Jose",
+      "isp": "Cisco OpenDNS, LLC",
+      "org": "Cisco OpenDNS, LLC",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "185.199.109.138": {
+      "country": "United States",
+      "city": "San Francisco",
+      "isp": "Fastly, Inc.",
+      "org": "GitHub, Inc",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false
+    },
+    "9.9.9.233": {
+      "country": "United States",
+      "city": "Berkeley",
+      "isp": "Quad9",
+      "org": "Quad9",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "8.8.8.100": {
+      "country": "United States",
+      "city": "Mountain View",
+      "isp": "Google LLC",
+      "org": "Level 3",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false
+    },
+    "2.57.122.13": {
+      "country": "The Netherlands",
+      "city": "Amsterdam",
+      "isp": "Unmanaged LTD",
+      "org": "Techoff SRV Limited",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "2602:80d:1007::35": {
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    "4.2.2.211": {
+      "country": "United States",
+      "city": "Monroe",
+      "isp": "Level 3 Communications, Inc.",
+      "org": "Level 3, LLC",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "76.76.10.65": {
+      "country": "Canada",
+      "city": "Toronto",
+      "isp": "Controld Inc.",
+      "org": "Controld Inc",
+      "hosting": false,
+      "proxy": true,
+      "mobile": false
+    },
+    "185.228.169.33": {
+      "country": "United Kingdom",
+      "city": "London",
+      "isp": "Daniel Cid",
+      "org": "DNS Anycast Cleanbrowsing Secondary",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "45.79.67.140": {
+      "country": "United States",
+      "city": "Fremont",
+      "isp": "Akamai Technologies, Inc.",
+      "org": "Linode",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false
+    },
+    "64.6.64.161": {
+      "country": "United States",
+      "city": "Lehi",
+      "isp": "Vercara, LLC",
+      "org": "Vercara, LLC",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "4.2.2.53": {
+      "country": "United States",
+      "city": "Raleigh",
+      "isp": "Level 3 Communications, Inc.",
+      "org": "Level 3, LLC",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "172.239.71.239": {
+      "country": "United States",
+      "city": "Los Angeles",
+      "isp": "Akamai Technologies, Inc.",
+      "org": "Akamai Technologies, Inc.",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false
+    },
+    "140.82.112.151": {
+      "country": "United States",
+      "city": "San Francisco",
+      "isp": "GitHub, Inc.",
+      "org": "GitHub, Inc.",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "185.242.232.164": {
+      "country": "Hong Kong",
+      "city": "Fo Tan",
+      "isp": "Cloudie Limited",
+      "org": "TEN",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false
+    },
+    "185.199.108.231": {
+      "country": "United States",
+      "city": "San Francisco",
+      "isp": "Fastly, Inc.",
+      "org": "GitHub, Inc",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false
+    },
+    "76.76.2.222": {
+      "country": "Canada",
+      "city": "Toronto",
+      "isp": "Controld Inc.",
+      "org": "Controld Inc",
+      "hosting": false,
+      "proxy": true,
+      "mobile": false
+    },
+    "64.6.64.72": {
+      "country": "United States",
+      "city": "Lehi",
+      "isp": "Vercara, LLC",
+      "org": "Vercara, LLC",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "8.8.4.104": {
+      "country": "United States",
+      "city": "Mountain View",
+      "isp": "Google LLC",
+      "org": "Level 3",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false
+    },
+    "4.2.2.170": {
+      "country": "United States",
+      "city": "Monroe",
+      "isp": "Level 3 Communications, Inc.",
+      "org": "Level 3, LLC",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "4.2.2.22": {
+      "country": "United States",
+      "city": "Monroe",
+      "isp": "Level 3 Communications, Inc.",
+      "org": "Level 3, LLC",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "195.184.76.127": {
+      "country": "United States",
+      "city": "Warrenton",
+      "isp": "Onyphe SAS",
+      "org": "ONYPHE",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "4.2.2.179": {
+      "country": "United States",
+      "city": "Monroe",
+      "isp": "Level 3 Communications, Inc.",
+      "org": "Level 3, LLC",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "208.67.220.136": {
+      "country": "United States",
+      "city": "San Jose",
+      "isp": "Cisco OpenDNS, LLC",
+      "org": "Cisco OpenDNS, LLC",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "192.30.252.105": {
+      "country": "United States",
+      "city": "Dulles",
+      "isp": "GitHub, Inc.",
+      "org": "GitHub, Inc.",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "1.0.0.211": {
+      "country": "Australia",
+      "city": "South Brisbane",
+      "isp": "Cloudflare, Inc",
+      "org": "APNIC and Cloudflare DNS Resolver project",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false
+    },
+    "76.76.10.75": {
+      "country": "Canada",
+      "city": "Toronto",
+      "isp": "Controld Inc.",
+      "org": "Controld Inc",
+      "hosting": false,
+      "proxy": true,
+      "mobile": false
+    },
+    "76.76.10.55": {
+      "country": "Canada",
+      "city": "Toronto",
+      "isp": "Controld Inc.",
+      "org": "Controld Inc",
+      "hosting": false,
+      "proxy": true,
+      "mobile": false
+    },
+    "168.227.224.197": {
+      "country": "Brazil",
+      "city": "Santa Rosa de Viterbo",
+      "isp": "SKYMAX TELECOMUNICAÇÕES LTDA ME",
+      "org": "SKYMAX TELECOMUNICAÇÕES LTDA ME",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "185.228.169.100": {
+      "country": "United Kingdom",
+      "city": "London",
+      "isp": "Daniel Cid",
+      "org": "DNS Anycast Cleanbrowsing Secondary",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "208.67.222.214": {
+      "country": "United States",
+      "city": "San Jose",
+      "isp": "Cisco OpenDNS, LLC",
+      "org": "Cisco OpenDNS, LLC",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "64.6.65.77": {
+      "country": "United States",
+      "city": "Lehi",
+      "isp": "Vercara, LLC",
+      "org": "Vercara, LLC",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false
+    },
+    "8.8.4.221": {
+      "country": "United States",
+      "city": "Mountain View",
+      "isp": "Google LLC",
+      "org": "Level 3",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false
+    }
+  }
+}
