@@ -1,0 +1,49 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Logs
+# =========================
+*.log
+log*.txt
+pilot_run_log.txt
+
+# =========================
+# Experiment outputs
+# =========================
+data/archive_*/
+data/outputs/
+*.csv
+*.json
+
+# 하지만 예제 데이터는 관리하고 싶다면 아래는 제외
+!data/outputs/ground_truth.csv
+!data/outputs/pilot_ip_list_40.csv
+
+# =========================
+# Cache
+# =========================
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# Zip files
+# =========================
+*.zip
