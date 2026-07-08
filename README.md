@@ -86,17 +86,3 @@ SAS 40개 → MAS 40개 순서로 순차 실행됩니다 (동시 실행 아님 �
 각 파일에 `ip, raw_output, runtime_sec, total_tokens, prompt_tokens,
 completion_tokens, error` 컬럼이 있습니다. 이후 `ground_truth.csv`와 IP
 기준으로 조인해서 Accuracy/F1/Recall을 계산하면 됩니다.
-
-## 알아두실 점 (제가 직접 실행해보지 못한 부분)
-
-- 이 코드는 crewAI 최신 문서 기준으로 작성했지만, 실제 설치된 crewAI 버전에
-  따라 `LLM` 클래스 인자명, `CrewOutput.token_usage`의 정확한 속성명이 조금
-  다를 수 있습니다. `run_pilot.py`에서 에러가 나면 `print(dir(output))`으로
-  실제 속성을 확인해서 맞춰주세요.
-- RDAP 응답에서 `org_name`을 vCard에서 파싱하는 부분은 RIR(ARIN/RIPE 등)마다
-  응답 구조가 조금씩 달라서, 특정 IP에서는 `None`이 나올 수 있습니다.
-  `smoke_test.py` 결과를 보고 실제 JSON 구조를 한 번 눈으로 확인하시는 걸
-  권장합니다.
-- 저의 실행 환경은 rdap.org / ip-api.com에 대한 아웃바운드 네트워크가 막혀
-  있어 실제 API 응답으로 검증하지 못했습니다. 로컬에서 `smoke_test.py`를
-  가장 먼저 돌려서 확인해주세요.
